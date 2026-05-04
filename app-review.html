@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TikTok App Review | Content Pipe</title>
+    <meta name="description" content="TikTok app review details for Content Pipe.">
+    <link rel="stylesheet" href="assets/site.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="site-header">
+        <a class="brand" href="./">
+          <img src="assets/content-pipe-app-icon-1024.png" alt="Content Pipe app icon">
+          <span>Content Pipe</span>
+        </a>
+        <nav aria-label="Site">
+          <a href="./app-review.html">App Review</a>
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./terms.html">Terms</a>
+        </nav>
+      </header>
+
+      <h1>TikTok App Review</h1>
+      <p class="lede">
+        Content Pipe is a desktop workflow for creators and authorized account operators to prepare short-form videos, review the final rendered video and caption, approve the package, and submit it to TikTok accounts connected through TikTok Login Kit.
+      </p>
+
+      <section class="section">
+        <h2>Reviewer Summary</h2>
+        <p>
+          A user connects their TikTok account, reviews a generated posting package, confirms the caption and settings, and approves the final TikTok upload action. The current TikTok integration is designed around Login Kit and Content Posting API inbox upload.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Login Kit Flow</h2>
+        <ol class="steps">
+          <li>The operator starts a local desktop OAuth connection flow.</li>
+          <li>The operator signs in through TikTok and grants the requested permissions.</li>
+          <li>Content Pipe stores OAuth tokens outside source control in restricted local storage.</li>
+          <li>TikTok passwords are never collected or stored by Content Pipe.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2>Content Posting Flow</h2>
+        <ol class="steps">
+          <li>The video pipeline creates a finished vertical video with voiceover and captions.</li>
+          <li>Content Pipe creates a review package with video path, caption, hashtags, music strategy, privacy guidance, AI-generated-content status, and posting schedule.</li>
+          <li>The operator reviews and approves the package before submission.</li>
+          <li>The app uses TikTok Content Posting API capabilities only after approval, then sends the video to the connected account's TikTok inbox for the creator to finish in TikTok.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2>Requested Permissions</h2>
+        <div class="spec-list">
+          <div>
+            <strong>user.info.basic</strong>
+            <span>Used to identify the connected TikTok account and confirm the operator is posting to the intended account.</span>
+          </div>
+          <div>
+            <strong>video.upload</strong>
+            <span>Used to upload an approved short-form video package to the connected TikTok account's inbox for creator completion in TikTok.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Operational Limits</h2>
+        <p>
+          Content Pipe is not a public social network, ad network, scraping service, or credential collection tool. It is a creator-controlled publishing workflow for TikTok accounts the user owns or is authorized to manage.
+        </p>
+      </section>
+
+      <footer>
+        <span>Content Pipe</span>
+        <span>App review information</span>
+      </footer>
+    </main>
+  </body>
+</html>

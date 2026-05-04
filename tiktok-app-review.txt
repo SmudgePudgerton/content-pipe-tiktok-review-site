@@ -1,0 +1,5 @@
+Content Pipe is a desktop workflow for creators and authorized account operators to prepare short-form videos, review the final rendered video and caption, approve the package, and submit it to TikTok accounts connected through TikTok Login Kit. The public website includes product documentation, support information, privacy policy, terms, and a dedicated TikTok app review page.
+
+Login Kit: the user starts a local desktop OAuth connection flow, signs in with TikTok, grants user.info.basic and video.upload permissions, and the app stores OAuth tokens outside source control for that connected account. TikTok passwords are never collected.
+
+Content Posting API: after the local video pipeline creates a finished video, Content Pipe creates a review package with the video, caption, hashtags, music strategy, privacy guidance, AI-generated-content status, and scheduled posting time. The user approves the package before submission. The app then uses video.upload to send approved videos to the connected TikTok account's inbox so the creator can complete the post inside TikTok.
